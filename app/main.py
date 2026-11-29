@@ -138,7 +138,7 @@ def get_task(
     return get_task_or_404(task_id, db, current_user)
 
 
-@app.put("/tasks/{task_id}", response_model=TaskResponse)
+@app.patch("/tasks/{task_id}", response_model=TaskResponse)
 def update_task(
     task_id: int,
     data: TaskUpdate,
